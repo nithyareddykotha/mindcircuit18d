@@ -1,291 +1,252 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Divine Wedding Invitation</title>
+<title>Nithya & Vamshi | Our Engagement ❤️</title>
 
 <style>
 * {
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 25px 10px;
-  background:
-    radial-gradient(circle, #641a0d, #180600);
-  font-family: Georgia, serif;
+    font-family: Georgia, serif;
+    background: #fff5f5;
+    color: #6b263f;
+    text-align: center;
 }
 
-.card {
-  position: relative;
-  isolation: isolate;
-  width: 380px;
-  max-width: 100%;
-  padding: 25px 20px;
-  text-align: center;
-  overflow: hidden;
-  border: 7px double #e8bd55;
-  outline: 2px solid #a76a20;
-  outline-offset: 4px;
-  border-radius: 12px;
-  background: linear-gradient(
-    145deg,
-    #741b0c,
-    #3b0905,
-    #741b0c
-  );
-  box-shadow: 0 20px 50px #000;
-  animation: appear 2s ease;
+header {
+    padding: 65px 15px 35px;
+    background: linear-gradient(135deg,#8f3156,#e8a1b5,#f8d9bd);
+    color: white;
 }
 
-@keyframes appear {
-  from {
-    opacity: 0;
-    transform: scale(.8);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
 }
 
-/* Divine Namam watermark */
-.namam {
-  position: absolute;
-  z-index: -1;
-  width: 245px;
-  height: 310px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%,-50%);
-  opacity: .27;
+header p {
+    font-size: 19px;
+    letter-spacing: 2px;
 }
 
-.namam svg {
-  width: 100%;
-  height: 100%;
+.photo-section {
+    padding: 40px 15px;
 }
 
-/* Shanku and Chakra */
-.symbols {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  margin: 8px 0 15px;
+.photo-frame {
+    max-width: 850px;
+    margin: auto;
+    padding: 12px;
+    background: linear-gradient(135deg,#d4af37,#fff0b3,#b8860b);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px #9c536455;
 }
 
-.symbol {
-  width: 75px;
-  height: 75px;
-  filter: drop-shadow(0 0 7px #e6b84e);
+.photo-frame img {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
 }
 
-.heading {
-  color: #ffdb83;
-  font-size: 27px;
-  text-shadow: 2px 2px 4px #000;
-  margin: 12px 0;
+.caption {
+    margin: 30px auto;
+    max-width: 750px;
+    padding: 20px;
 }
 
-.subheading {
-  color: #fff0c0;
-  font-size: 15px;
-  line-height: 1.8;
+.caption h2 {
+    font-size: 32px;
+    color: #a33d65;
+    margin-bottom: 20px;
 }
 
-.names {
-  color: #ffe9a4;
-  font-size: 30px;
-  font-weight: bold;
-  line-height: 1.5;
-  text-shadow: 2px 2px 5px #000;
+.caption p {
+    font-size: 19px;
+    line-height: 1.9;
 }
 
-.divider {
-  color: #ffca5a;
-  font-size: 26px;
-  margin: 5px;
+.memories {
+    background: #fce6ec;
+    padding: 50px 20px;
 }
 
-.date {
-  color: #ffdc82;
-  border-top: 2px solid #dcae50;
-  border-bottom: 2px solid #dcae50;
-  padding: 13px 5px;
-  margin: 18px 0;
-  font-size: 22px;
+.memories h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
 }
 
-.venue {
-  color: #ffdf8a;
-  font-size: 22px;
-  font-weight: bold;
+.memory-box {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #b96b8255;
 }
 
-.footer {
-  color: #ffedc2;
-  font-size: 15px;
-  line-height: 1.8;
+.memory-box p {
+    font-size: 19px;
+    line-height: 2;
 }
 
-.om {
-  color: #ffca55;
-  font-size: 32px;
+.quote {
+    padding: 55px 20px;
+    background: linear-gradient(135deg,#9c345e,#d77d9c);
+    color: white;
 }
 
-button {
-  padding: 12px 20px;
-  margin-top: 15px;
-  border: 2px solid #f4d58b;
-  background: linear-gradient(#f9df98,#c18a32);
-  color: #511004;
-  border-radius: 5px;
-  font-weight: bold;
-  cursor: pointer;
+.quote h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
 }
 
-@media(max-width:400px) {
-  .card { width: 95%; }
-  .names { font-size: 26px; }
+.quote p {
+    font-size: 21px;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 30px;
+    background: #542238;
+    color: white;
+    font-size: 17px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: float 8s linear infinite;
+    z-index: 5;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.gold {
+    color: #f6d77a;
 }
 </style>
 </head>
 
 <body>
 
-<div class="card">
+<header>
+    <p>✨ A BEAUTIFUL BEGINNING ✨</p>
+    <h1>Nithya ❤️ Vamshi</h1>
+    <p>OUR ENGAGEMENT MEMORIES</p>
+    <h2 style="margin-top:25px">💍 Together Forever 💍</h2>
+</header>
 
-  <!-- Lord Venkateswara Namam -->
-  <div class="namam">
-    <svg viewBox="0 0 200 280">
+<section class="photo-section">
 
-      <path d="M35 15 L35 125
-        Q35 225 100 250
-        Q165 225 165 125 L165 15"
-        fill="none"
-        stroke="white"
-        stroke-width="23"
-        stroke-linecap="round"/>
+    <div class="photo-frame">
+        <img src="0D5A9947.JPG"
+             alt="Nithya and Vamshi Engagement">
+    </div>
 
-      <path d="M100 12 L100 225"
-        stroke="#e52320"
-        stroke-width="19"
-        stroke-linecap="round"/>
+    <div class="caption">
+        <h2>Our Special Day ❤️</h2>
 
-      <path d="M65 245 Q100 265 135 245"
-        fill="none"
-        stroke="#ffd15b"
-        stroke-width="9"/>
-    </svg>
-  </div>
+        <p>
+            Some moments become memories.
+            Some memories become treasures.
+            And some people become our entire world. 💕
 
-  <div class="om">ॐ</div>
+            <br><br>
 
-  <div class="subheading">
-    श्री वेंकटेश्वर स्वामी की कृपा से<br>
-    With the Divine Blessings of Lord Venkateswara
-  </div>
+            That beautiful day gave us a memory
+            we will cherish for a lifetime.
 
-  <!-- Shanku and Chakra -->
-  <div class="symbols">
+            <br><br>
 
-    <!-- Shanku -->
-    <svg class="symbol" viewBox="0 0 100 100">
-      <g fill="#f5cf72" stroke="#fff0b5"
-         stroke-width="2">
-        <path d="M18 57
-          C10 48 17 36 29 32
-          C42 27 50 34 55 45
-          C61 58 73 61 83 52
-          C84 72 69 85 48 82
-          C31 80 23 71 18 57Z"/>
-        <path d="M29 35 Q38 50 47 74
-          M41 33 Q48 48 57 71
-          M55 43 Q62 54 73 60"
-          fill="none"/>
-        <path d="M18 57 L9 49 L13 65 Z"/>
-      </g>
-      <circle cx="49" cy="53" r="5" fill="#9c3215"/>
-    </svg>
+            Two hearts, one beautiful journey. 🥰
+        </p>
+    </div>
 
-    <!-- Chakra -->
-    <svg class="symbol" viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="38"
-        fill="none" stroke="#f5cf72" stroke-width="6"/>
-      <circle cx="50" cy="50" r="27"
-        fill="none" stroke="#f5cf72" stroke-width="3"/>
-      <circle cx="50" cy="50" r="9"
-        fill="#f5cf72"/>
-      <g stroke="#ffe9a4" stroke-width="3">
-        <path d="M50 12 V41 M50 59 V88
-        M12 50 H41 M59 50 H88
-        M23 23 L43 43 M57 57 L77 77
-        M77 23 L57 43 M43 57 L23 77"/>
-      </g>
-    </svg>
+</section>
 
-  </div>
+<section class="memories">
 
-  <div class="heading">
-    शुभ विवाहम्
-  </div>
+    <h2>Our Beautiful Beginning 🌸</h2>
 
-  <div class="subheading">
-    WEDDING INVITATION<br><br>
-    With the blessings of our elders,<br>
-    we cordially invite you and your family<br>
-    to the auspicious wedding ceremony of
-  </div>
+    <div class="memory-box">
+        <p>
+            💗 The beginning of our forever<br>
+            💗 A day filled with smiles<br>
+            💗 Beautiful moments with family<br>
+            💗 Two hearts promising a lifetime<br>
+            💗 A memory to cherish forever
+        </p>
+    </div>
 
-  <br>
+</section>
 
-  <div class="names">
-    NITHYA REDDY
-  </div>
+<section class="quote">
 
-  <div class="divider">॥ श्री ॥</div>
+    <h2>To My Favourite Person ❤️</h2>
 
-  <div class="names">
-    VAMSHI REDDY
-  </div>
+    <p>
+        Dear Vamshi,
 
-  <div class="date">
-    14 FEBRUARY
-  </div>
+        <br><br>
 
-  <div class="subheading">
-    Wedding Venue
-  </div>
+        Life gave me many beautiful moments,
+        but having you beside me is one of
+        my greatest blessings.
 
-  <div class="venue">
-    📍 PALAKURTHI
-  </div>
+        <br><br>
 
-  <br>
+        Let's create a million more memories,
+        laugh together, grow together
+        and hold each other's hands forever.
 
-  <div class="footer">
-    May Lord Venkateswara Swamy<br>
-    shower His divine blessings upon<br>
-    the couple and their families.<br><br>
+        <br><br>
 
-    We request your gracious presence<br>
-    and blessings on this auspicious occasion.
-  </div>
+        With all my love,<br>
+        <span class="gold">Your Nithya ❤️</span>
+    </p>
 
-  <div class="om">🙏 ॐ नमो नारायणाय 🙏</div>
+</section>
 
-  <button onclick="window.print()">
-    Print Invitation
-  </button>
+<footer>
+    <p>Made with ❤️ for Nithya & Vamshi</p>
+    <p style="margin-top:12px">One Love • One Journey • Forever ♾️</p>
+    <p style="margin-top:15px">💍 Our Forever Story 💍</p>
+</footer>
 
-</div>
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["❤️","💕","✨","🌸","💖"][
+        Math.floor(Math.random()*5)
+    ];
+
+    heart.style.left = Math.random()*100+"vw";
+    heart.style.fontSize = (15+Math.random()*20)+"px";
+    heart.style.animationDuration = (5+Math.random()*5)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(),10000);
+}
+
+setInterval(createHeart,500);
+</script>
 
 </body>
 </html>
+
