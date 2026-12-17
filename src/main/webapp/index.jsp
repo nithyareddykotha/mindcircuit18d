@@ -5,7 +5,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nithya & Vamshi | Our Engagement ❤️</title>
+<title>Nithya ❤️ Vamshi</title>
 
 <style>
 * {
@@ -15,238 +15,162 @@
 }
 
 body {
-    font-family: Georgia, serif;
-    background: #fff5f5;
-    color: #6b263f;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3, #a18cd1);
+}
+
+.container {
     text-align: center;
-}
-
-header {
-    padding: 65px 15px 35px;
-    background: linear-gradient(135deg,#8f3156,#e8a1b5,#f8d9bd);
+    background: rgba(255,255,255,0.2);
+    padding: 45px 30px;
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 35px rgba(255,255,255,0.4);
+    width: 90%;
+    max-width: 500px;
     color: white;
+    z-index: 2;
 }
 
-header h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
-}
-
-header p {
-    font-size: 19px;
-    letter-spacing: 2px;
-}
-
-.photo-section {
-    padding: 40px 15px;
-}
-
-.photo-frame {
-    max-width: 850px;
-    margin: auto;
-    padding: 12px;
-    background: linear-gradient(135deg,#d4af37,#fff0b3,#b8860b);
-    border-radius: 20px;
-    box-shadow: 0 10px 35px #9c536455;
-}
-
-.photo-frame img {
-    width: 100%;
-    display: block;
-    border-radius: 12px;
-}
-
-.caption {
-    margin: 30px auto;
-    max-width: 750px;
-    padding: 20px;
-}
-
-.caption h2 {
-    font-size: 32px;
-    color: #a33d65;
+h1 {
+    font-size: 38px;
     margin-bottom: 20px;
+    text-shadow: 2px 2px 10px #ff0055;
 }
 
-.caption p {
-    font-size: 19px;
-    line-height: 1.9;
-}
-
-.memories {
-    background: #fce6ec;
-    padding: 50px 20px;
-}
-
-.memories h2 {
+.names {
     font-size: 32px;
-    margin-bottom: 25px;
-}
-
-.memory-box {
-    max-width: 650px;
-    margin: auto;
-    background: white;
-    padding: 30px;
-    border-radius: 20px;
-    box-shadow: 0 5px 20px #b96b8255;
-}
-
-.memory-box p {
-    font-size: 19px;
-    line-height: 2;
-}
-
-.quote {
-    padding: 55px 20px;
-    background: linear-gradient(135deg,#9c345e,#d77d9c);
-    color: white;
-}
-
-.quote h2 {
-    font-size: 30px;
-    margin-bottom: 20px;
-}
-
-.quote p {
-    font-size: 21px;
-    line-height: 1.8;
-}
-
-footer {
-    padding: 30px;
-    background: #542238;
-    color: white;
-    font-size: 17px;
+    font-weight: bold;
+    margin: 25px 0;
 }
 
 .heart {
-    position: fixed;
-    bottom: -30px;
-    pointer-events: none;
-    animation: float 8s linear infinite;
-    z-index: 5;
+    color: red;
+    font-size: 45px;
+    animation: beat 1s infinite;
+    display: inline-block;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.4); }
+}
+
+.message {
+    font-size: 19px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+button {
+    background: #ff1744;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e60039;
+    transform: scale(1.08);
+}
+
+#secret {
+    display: none;
+    margin-top: 25px;
+    font-size: 20px;
+    color: #fff5f8;
+    line-height: 1.6;
+}
+
+.floating-heart {
+    position: absolute;
+    bottom: -50px;
+    color: white;
+    font-size: 25px;
+    animation: float 7s linear infinite;
+    opacity: 0.8;
 }
 
 @keyframes float {
-    to {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
         transform: translateY(-110vh) rotate(360deg);
         opacity: 0;
     }
-}
-
-.gold {
-    color: #f6d77a;
 }
 </style>
 </head>
 
 <body>
 
-<header>
-    <p>✨ A BEAUTIFUL BEGINNING ✨</p>
-    <h1>Nithya ❤️ Vamshi</h1>
-    <p>OUR ENGAGEMENT MEMORIES</p>
-    <h2 style="margin-top:25px">💍 Together Forever 💍</h2>
-</header>
+<div class="container">
 
-<section class="photo-section">
+    <h1>Forever & Always ❤️</h1>
 
-    <div class="photo-frame">
-        <img src="0D5A9947.JPG"
-             alt="Nithya and Vamshi Engagement">
+    <div class="names">
+        Nithya <span class="heart">❤️</span> Vamshi
     </div>
 
-    <div class="caption">
-        <h2>Our Special Day ❤️</h2>
-
-        <p>
-            Some moments become memories.
-            Some memories become treasures.
-            And some people become our entire world. 💕
-
-            <br><br>
-
-            That beautiful day gave us a memory
-            we will cherish for a lifetime.
-
-            <br><br>
-
-            Two hearts, one beautiful journey. 🥰
-        </p>
-    </div>
-
-</section>
-
-<section class="memories">
-
-    <h2>Our Beautiful Beginning 🌸</h2>
-
-    <div class="memory-box">
-        <p>
-            💗 The beginning of our forever<br>
-            💗 A day filled with smiles<br>
-            💗 Beautiful moments with family<br>
-            💗 Two hearts promising a lifetime<br>
-            💗 A memory to cherish forever
-        </p>
-    </div>
-
-</section>
-
-<section class="quote">
-
-    <h2>To My Favourite Person ❤️</h2>
-
-    <p>
-        Dear Vamshi,
-
-        <br><br>
-
-        Life gave me many beautiful moments,
-        but having you beside me is one of
-        my greatest blessings.
-
-        <br><br>
-
-        Let's create a million more memories,
-        laugh together, grow together
-        and hold each other's hands forever.
-
-        <br><br>
-
-        With all my love,<br>
-        <span class="gold">Your Nithya ❤️</span>
+    <p class="message">
+        Two Hearts ❤️<br>
+        One Beautiful Story 💕<br>
+        A Bond That Grows Stronger Every Day!
     </p>
 
-</section>
+    <button onclick="showLove()">
+        Click For A Surprise 💌
+    </button>
 
-<footer>
-    <p>Made with ❤️ for Nithya & Vamshi</p>
-    <p style="margin-top:12px">One Love • One Journey • Forever ♾️</p>
-    <p style="margin-top:15px">💍 Our Forever Story 💍</p>
-</footer>
+    <div id="secret">
+        Dear Vamshi ❤️<br><br>
+        You are my favourite person,<br>
+        my sweetest happiness,<br>
+        and my beautiful forever. 🥰<br><br>
+        With Love,<br>
+        Nithya 💖
+    </div>
+
+</div>
 
 <script>
+function showLove() {
+    document.getElementById("secret").style.display = "block";
+}
+
+// Floating hearts animation
 function createHeart() {
     const heart = document.createElement("div");
-    heart.className = "heart";
-    heart.innerHTML = ["❤️","💕","✨","🌸","💖"][
-        Math.floor(Math.random()*5)
-    ];
+    heart.className = "floating-heart";
+    heart.innerHTML = "❤️";
 
-    heart.style.left = Math.random()*100+"vw";
-    heart.style.fontSize = (15+Math.random()*20)+"px";
-    heart.style.animationDuration = (5+Math.random()*5)+"s";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (4 + Math.random() * 5) + "s";
+    heart.style.fontSize = (15 + Math.random() * 30) + "px";
 
     document.body.appendChild(heart);
 
-    setTimeout(() => heart.remove(),10000);
+    setTimeout(() => {
+        heart.remove();
+    }, 9000);
 }
 
-setInterval(createHeart,500);
+setInterval(createHeart, 400);
 </script>
 
 </body>
 </html>
 
+
+       
