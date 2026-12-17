@@ -1,0 +1,82 @@
+
+pipeline {
+    agent any
+
+    stages {
+
+        stage('Git Checkout') {
+            steps {
+                echo 'Cloning the Git repository'
+                git branch: 'main',
+                    url: 'https://github.com/nithyareddykotha/mindcircuit18d.git'
+            }
+        }
+
+        stage('Building the Code') {
+            steps {
+                echo 'Building the code'
+                sh 'mvn clean install'
+            }
+        }
+
+        stage('Deploy to Multiple Environments') {
+            parallel {
+
+                stage('Deploy to uat') {
+                    steps {
+                        echo 'Deploying code into Tomcat'
+
+                        deploy adapters: [
+                            tomcat9(
+                                alternativeDeploymentContext: '',
+                                credentialsId: 'tomcat',
+                                path: '',
+                                url: 'http://98.81.246.164:8090/'
+                            )
+                        ],
+                        contextPath: 'nivam',
+                        war: '**/*.war'
+                    }
+                }
+
+                stage('deploy to prod') {
+                    steps {
+				
+                        echo 'Deploying code into Tomcat'
+
+                        deploy adapters: [
+                            tomcat9(
+                                alternativeDeploymentContext: '',
+                                credentialsId: 'tomcat',
+                                path: '',
+                                url: 'http://98.81.246.164:8090/'
+                            )
+                        ],
+                        contextPath: 'nivam',
+                        war: '**/*.war'
+                    }
+                }
+				
+				stage('deploy to Q/A') {
+                    steps {
+                    
+                        echo 'Deploying code into Tomcat'
+
+                        deploy adapters: [
+                            tomcat9(
+                                alternativeDeploymentContext: '',
+                                credentialsId: 'tomcat',
+                                path: '',
+                                url: 'http://98.81.246.164:8090/'
+                            )
+                        ],
+                        contextPath: 'nivam',
+                        war: '**/*.war'
+                    }
+                }
+				
+
+            }
+        }
+    }
+}
